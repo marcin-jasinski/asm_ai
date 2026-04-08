@@ -1,7 +1,13 @@
+# --- build output ---
+build/
+
 # --- binaries ---
 *.o
 *.obj
 asm_ai
+
+# --- config (contains API key) ---
+config
 
 # --- listing and debug files ---
 *.lst
@@ -14,6 +20,7 @@ api_key.txt
 secrets.asm
 
 # --- IDE ---
+.github/
 .vscode/
 .idea/
 *.swp

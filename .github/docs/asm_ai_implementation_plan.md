@@ -1400,13 +1400,13 @@ read_all_from_pipe:
 
 ## 8. Implementation Phases
 
-### Phase 1: Foundation ("Hello World")
+### ✅ Phase 1: Foundation ("Hello World")
 
-**Files:** `main.asm`, `constants.inc`, `macros.inc`, `syscalls.asm`, `io.asm`
+**Files:** `main.asm`, `constants.inc`, `macros.inc`, `syscalls.asm`, `io.asm`, `Makefile`, `config.example`
 
 **Goal:** Program compiles, prints banner, reads a line, echoes it back.
 
-**Milestone:** `make && ./build/agent` prints banner, waits for input, echoes it.
+**✅ Milestone:** `make && ./build/agent` prints banner, waits for input, echoes it.
 
 **Implementation details:**
 - `_start` → print banner → loop: print prompt → read_line → print_line → repeat
